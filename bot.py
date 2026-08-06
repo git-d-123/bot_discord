@@ -29,6 +29,8 @@ async def on_message(message):
         await message.channel.send("\U0001f642")
     elif message.content.startswith('senha'):
         await message.channel.send(gen_pass())
+    elif message.content.startswith($animals)
+        await message.channel.send('cow,dog,cat...')
     else:
         await message.channel.send(message.content)
 
